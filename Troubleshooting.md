@@ -5,6 +5,7 @@ A common issue we have run into are issues with an existing babel config in a pr
 A quick fix until Cypress look into this is to provide an empty babel config in `babel.config.js` when the cypress process is running:
 
 ###### babel.config.js
+
 ```javascript
 module.exports = process.env.CYPRESS_INTERNAL_ENV
   ? {}

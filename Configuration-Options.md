@@ -1,21 +1,21 @@
-| Property                  | Required | Default           
-| ------------------------  | -------- | -------
-| [version](#version)       | Required | 
-| [themes](#themes)         | Optional | `null`
-| [plugins](#plugins)       | Optional | `null`
-| [seedsPath](#seedspath)   | Optional | `cypress/seeds`
-| [multisite](#multisite)   | Optional | `false`
-| [url](#url)               | Optional | `http://localhost`
-| [port](#port)             | Optional | `80`
-| [dbPort](#dbport)         | Optional | `3306`
-| [configFile](#configfile) | Optional | `null`
-| [config](#config)         | Optional | `null`
-| [timezone](#timezone)     | Optional | `null`
-| [muPlugins](#muplugins)   | Optional | `null`
-| [wpContent](#wpcontent)   | Optional | `null`
-| [locale](#locale)         | Optional | `en_US`
-| [phpVersion](#phpversion) | Optional | `7.4`
-| [phpMemoryLimit](#phpMemoryLimit) | Optional | `128M`
+| Property                          | Required | Default            |
+|-----------------------------------|----------|--------------------|
+| [version](#version)               | Required |                    |
+| [themes](#themes)                 | Optional | `null`             |
+| [plugins](#plugins)               | Optional | `null`             |
+| [seedsPath](#seedspath)           | Optional | `cypress/seeds`    |
+| [multisite](#multisite)           | Optional | `false`            |
+| [url](#url)                       | Optional | `http://localhost` |
+| [port](#port)                     | Optional | `80`               |
+| [dbPort](#dbport)                 | Optional | `3306`             |
+| [configFile](#configfile)         | Optional | `null`             |
+| [config](#config)                 | Optional | `null`             |
+| [timezone](#timezone)             | Optional | `null`             |
+| [muPlugins](#muplugins)           | Optional | `null`             |
+| [wpContent](#wpcontent)           | Optional | `null`             |
+| [locale](#locale)                 | Optional | `en_US`            |
+| [phpVersion](#phpversion)         | Optional | `7.4`              |
+| [phpMemoryLimit](#phpMemoryLimit) | Optional | `128M`             |
 
 ## version
 
@@ -34,33 +34,33 @@
 
 ## seedsPath
 
--   Type: `string`
--   Example: `cypress/seeds`
+- Type: `string`
+- Example: `cypress/seeds`
 
 ## multisite
 
--   Type: any of the following: `boolean` or `string`
--   Example: `true`
+- Type: any of the following: `boolean` or `string`
+- Example: `true`
 
 ## url
 
--   Type: any of the following: `boolean` or `string`
--   Example: `my-wordpress-site.test`
+- Type: any of the following: `boolean` or `string`
+- Example: `my-wordpress-site.test`
 
 ## port
 
--   Type: `number`
--   Example: `3000`
+- Type: `number`
+- Example: `3000`
 
 ## dbPort
 
--   Type: `number`
--   Example: `3307`
+- Type: `number`
+- Example: `3307`
 
 ## configFile
 
--   Type: `string`
--   Example: `path/to/config.php`
+- Type: `string`
+- Example: `path/to/config.php`
 
 ### constraints
 
@@ -74,55 +74,55 @@
 
 ## config
 
--   Type: `object` 
+- Type: `object` 
 
 ## timezone
 
--   Type: `string`
+- Type: `string`
 
 ## muPlugins
 
 `muPlugins`
 
--   Type: `object` 
+- Type: `object` 
 
-| Property      | Required                                                       |
-| ------------- | -------- 
-| [vip](#vip)   | Optional 
-| [path](#path) | Optional 
+| Property      | Required |
+|---------------|----------|
+| [vip](#vip)   | Optional |
+| [path](#path) | Optional |
 
 ### vip
 
--   Type: `boolean`
+- Type: `boolean`
 
 ### path
 
--   Type: `string`
+- Type: `string`
 
 ## wpContent
 
 `wpContent`
 
--   Type: `object` 
+- Type: `object` 
 
-| Property      | Required                                                       |
-| ------------- | -------- 
-| [path](#path) | Required
-| [activeTheme](#activeTheme) | Optional 
-| [activePlugins](#activePlugins) | Optional 
+| Property                        | Required |
+|---------------------------------|----------|
+| [path](#path)                   | Required |
+| [activeTheme](#activeTheme)     | Optional |
+| [activePlugins](#activePlugins) | Optional |
 
 ## path
 
--   Type: `string`
--   Example: `path/to/wp-content`
+- Type: `string`
+- Example: `path/to/wp-content`
 
 ## activeTheme
 
--   Type: `string`
+- Type: `string`
 
 ## activePlugins
 
--   Type: `string[]`
+- Type: `string[]`
 
 ## locale
 
