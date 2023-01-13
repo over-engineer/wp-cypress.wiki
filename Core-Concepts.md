@@ -1,9 +1,9 @@
 Automated tests tend to consist of four steps: 
 
 1. Setup
-1. Exercise
-1. Verification
-1. Teardown
+2. Exercise
+3. Assertion
+4. Teardown
 
 ## Step One: Setup
 
