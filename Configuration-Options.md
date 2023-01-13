@@ -132,7 +132,7 @@ Set the locale of WordPress. Any locale set is dependent on compatibility as out
 
 ## phpVersion
 
-Set the version of PHP to run the WP-Cypress environment on.
+Set the version of PHP to run the WP Cypress environment on.
 
 - Type: `number`
 
