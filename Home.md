@@ -211,11 +211,11 @@ module.exports = defineConfig({
 
 Once installed, WP Cypress is executable from `./node_modules/.bin`. These commands are now available to run in your project root directory:
 
-Name |  Description | Example | Flags
---- | --- | --- | ---
-start | Start a test environment | `wp-cypress start` | `--no-volumes`
-stop | Stop the current test environment | `wp-cypress stop` | 
-wp | Execute the WordPress CLI in the running container | `wp-cypress wp "cli version"` | 
+| Name  | Description                                        | Example                       | Flags          |
+|-------|----------------------------------------------------|-------------------------------|----------------|
+| start | Start a test environment                           | `wp-cypress start`            | `--no-volumes` |
+| stop  | Stop the current test environment                  | `wp-cypress stop`             |                |
+| wp    | Execute the WordPress CLI in the running container | `wp-cypress wp "cli version"` |                |
 
 By default, WP Cypress will run on port `80` and be available to access at `http://localhost` unless a custom port number is specified in the configuration options, or you are using a multisite with custom domains and subdomains. In this case you should specify the `baseUrl` for cypress.
 
