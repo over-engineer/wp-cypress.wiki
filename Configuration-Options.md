@@ -19,8 +19,8 @@
 
 ## version
 
--   Type: any of the following: `string` or `array`
--   Example: `[5.4, 5.5]`
+- Type: any of the following: `string` or `string[]`
+- Example: `["5.4", "5.5"]`
 
 ## themes
 
