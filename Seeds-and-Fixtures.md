@@ -113,7 +113,7 @@ class CategoriesSeeder extends Seeder {
 }
 ```
 
-You can run the seeder `clean()` method in your tests by using `cy.cleanThenSeed()` to run the clean before executing your seeder, or `cy.seedClean()` to run the clean up on its own.
+You can run the seeder `clean()` method in your tests by using `cy.cleanThenSeed()` to run the clean before executing your seeder, or `cy.seedClean()` to run the cleanup on its own.
 
 ```js
 describe("Categories.", () => {
