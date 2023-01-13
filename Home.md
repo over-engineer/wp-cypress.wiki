@@ -67,7 +67,7 @@ Configuration options are added to the [cypress configuration](https://docs.cypr
 
 ### Example Configurations
 
-##### Plugins/Themes
+##### Plugins/Theme
 
 ```javascript
 const { defineConfig } = require('cypress');
@@ -110,7 +110,7 @@ module.exports = defineConfig({
 });
 ```
 
-#####  Plugins/Theme/Mu-plugins
+##### Plugins/Theme/Mu-plugins
 
 ```javascript
 const { defineConfig } = require('cypress');
@@ -133,7 +133,7 @@ module.exports = defineConfig({
 });
 ```
 
-#####  Plugins/Theme/Mu-plugins with VIP
+##### Plugins/Theme/Mu-plugins with VIP
 
 ```javascript
 const { defineConfig } = require('cypress');
