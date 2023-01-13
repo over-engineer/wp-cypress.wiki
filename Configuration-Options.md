@@ -141,4 +141,4 @@ Set the version of PHP to run the WP Cypress environment on.
 Set the memory limit of PHP running on the created environment.
 
 - Type: `string`
-- Example: `1G` - 1 Gigabyte
+- Example: `1G` — 1 Gigabyte

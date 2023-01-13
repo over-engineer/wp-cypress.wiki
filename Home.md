@@ -161,7 +161,7 @@ wp | Execute the WordPress CLI in the running container | `wp-cypress wp "cli ve
 
 By default, WP Cypress will run on port 80 and be available to access at `http://localhost` unless a custom port number is specified in the configuration options or you are using a multisite with custom domains and subdomains. In this case you should specify the `baseUrl` for cypress.
 
-Start a test environment by running `wp-cypress start` in your project root directory. This may take a while as it builds and starts a new docker container - however, subsequent builds will be quicker. 
+Start a test environment by running `wp-cypress start` in your project root directory. This may take a while as it builds and starts a new docker container — however, subsequent builds will be quicker. 
 
 **Note: If you make a change to the configuration, you will need to re-run `wp-cypress start` and restart cypress for the changes to take effect.** 
 
