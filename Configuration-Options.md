@@ -126,7 +126,7 @@
 
 ## locale
 
-Set the locale of WordPress. Any locale set is dependent on compatibility as outlined in the [WordPress polyglot and locales page.](https://make.wordpress.org/polyglots/teams/)
+Set the locale of WordPress. Any locale set is dependent on compatibility as outlined in the [WordPress polyglot and locales page](https://make.wordpress.org/polyglots/teams/).
 
 - Type: `string`
 

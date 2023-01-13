@@ -31,7 +31,7 @@ In the third step, assertion, we ask, “Did the code do the thing it was expect
 
 ## Step Four: Teardown
 
-Finally, in teardown, we put the application back the way we found it before running any more tests. In WP Cypress this is handled before each describe block so you don't have to worry about it. This process consists of:
+Finally, in teardown, we put the application back the way we found it before running any more tests. In WP Cypress this is handled before each describe block, so you don't have to worry about it. This process consists of:
 
 1. Ensuring the correct version of WordPress are running for the current block of tests.
 2. Re-setting the database.
