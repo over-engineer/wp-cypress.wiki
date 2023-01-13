@@ -7,7 +7,7 @@ Automated tests tend to consist of four steps:
 
 ## Step One: Setup
 
-In the first step, setup, we create the data and environment that the test needs in order run. WP Cypress handles creating an environment but we may also need to perform additional set up before specific tests or populate the database with test data. To help with this, WP Cypress allows you to seed the database using seeds and fixtures. Seeds execute PHP in the running container allowing you to perform any required logic you need to populate your database with data. Alongside this you can use fixtures as a way to create data in a structured way.
+In the first step, setup, we create the data and environment that the test needs in order run. WP Cypress handles creating an environment, but we may also need to perform additional set up before specific tests or populate the database with test data. To help with this, WP Cypress allows you to seed the database using seeds and fixtures. Seeds execute PHP in the running container allowing you to perform any required logic you need to populate your database with data. Alongside this you can use fixtures as a way to create data in a structured way.
 
 Head to the [documentation](https://github.com/bigbite/wp-cypress/wiki/seeds-and-fixtures) on Seeds and Fixtures and to learn more about how you can use them.
 

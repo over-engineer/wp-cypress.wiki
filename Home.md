@@ -2,7 +2,7 @@
 
 ## Requirements
 
-WP Cypress is an NPM package that is designed to be installed on a per project basis. Please ensure your machine has the following requirements installed.
+WP Cypress is an NPM package that is designed to be installed on a per-project basis. Please ensure your machine has the following requirements installed.
 
 - Node [version: `>=12.22.0`]
 - NPM

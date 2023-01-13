@@ -19,7 +19,7 @@
 
 ## version
 
--   Type: any of the folllowing: `string` or `array`
+-   Type: any of the following: `string` or `array`
 -   Example: `[5.4, 5.5]`
 
 ## themes
@@ -39,12 +39,12 @@
 
 ## multisite
 
--   Type: any of the folllowing: `boolean` or `string`
+-   Type: any of the following: `boolean` or `string`
 -   Example: `true`
 
 ## url
 
--   Type: any of the folllowing: `boolean` or `string`
+-   Type: any of the following: `boolean` or `string`
 -   Example: `my-wordpress-site.test`
 
 ## port

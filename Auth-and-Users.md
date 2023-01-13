@@ -1,6 +1,6 @@
 ## Default users
 
-By default there are five users generated one for each default user role:
+By default, there are five users generated one for each default user role:
 
 ### Admin
 
@@ -33,7 +33,7 @@ To save time on tests and so you don't have to perform any login/authentificatio
 
 ## Creating a user
 
-You can generate other users when seeding your database with test data. You can make use of the existing User fixture or perform any custom logic that may required.
+You can generate other users when seeding your database with test data. You can make use of the existing User fixture or perform any custom logic that may be required.
 
 An example of using a fixture:
 
@@ -61,7 +61,7 @@ cy.switchUser('exampleuser');
 
 ### Manual User Switching
 
-In some cases you may have situations where the login needs to go through the full process to execute any hooks or background processes as part of your site. The standard user switching method above will not work for these requirements. Instead a manual login will be required, forcing WP-Cypress to run through the `wp-login.php` rather than bypassing the authentication as outlined above. A manual login can simply be achieved by adding a password as the optional second parameter to `cy.switchUser()`.
+In some cases you may have situations where the login needs to go through the full process to execute any hooks or background processes as part of your site. The standard user switching method above will not work for these requirements. Instead, a manual login will be required, forcing WP-Cypress to run through the `wp-login.php` rather than bypassing the authentication as outlined above. A manual login can simply be achieved by adding a password as the optional second parameter to `cy.switchUser()`.
 
 ```js
 cy.switchUser('exampleuser', 'password123');
