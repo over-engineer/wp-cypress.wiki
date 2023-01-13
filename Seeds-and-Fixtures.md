@@ -31,7 +31,7 @@ class DefaultSeeder extends Seeder {
 
 Fixture classes are also stored in the `seeds` directory. Fixture classes may have any name you wish, but again, you should probably follow some sensible convention, such as `CommentFixture`.
 
-A fixture needs two methods: `defaults` and `generate`. Defaults generate the default properties  and the generate function performs the required logic that is run on create to add a single record, whatever it may be, to your database. You can use some of WP_Cypress's utility functions to help and also when creating dummy data you have access to a `Faker` factory. You can read faker's documentation [here](https://github.com/fzaninotto/Faker#create-fake-data).
+A fixture needs two methods: `defaults` and `generate`. Defaults generate the default properties  and the generate function performs the required logic that is run on create to add a single record, whatever it may be, to your database. You can use some of WP Cypress's utility functions to help and also when creating dummy data you have access to a `Faker` factory. You can read faker's documentation [here](https://github.com/fzaninotto/Faker#create-fake-data).
 
 ```php
 <?php
