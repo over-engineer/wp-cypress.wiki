@@ -5,7 +5,7 @@
 1. Install cypress
 
     ```sh
-    npm i cypress --save-dev
+    npm i --save-dev cypress
     ```
 
 2. Initialize cypress
@@ -17,7 +17,7 @@
 3. Install WP Cypress
 
     ```sh
-    npm i @bigbite/wp-cypress --save-dev
+    npm i --save-dev @bigbite/wp-cypress
     ```
 
 4. Add the support file to `/cypress/support/index.js`
@@ -26,7 +26,7 @@
     import '@bigbite/wp-cypress/lib/cypress-support';
     ```
 
-5. Add the plugin to `/cypress/plugins/index.js`.
+5. Add the plugin to `/cypress/plugins/index.js`
 
     ```javascript
     const wpCypressPlugin = require('@bigbite/wp-cypress/lib/cypress-plugin');
@@ -36,7 +36,7 @@
     }
     ```
 
-6. Update `/cypress.json` with [your configuration](#configuration).
+6. Update `/cypress.json` with [your configuration](#configuration)
 
 7. Start WP Cypress
 
@@ -50,15 +50,15 @@ Configuration options are added to the [cypress configuration](https://docs.cypr
 
 ### Example Configurations
 
-##### Plugins/Themes
+##### Plugins/Theme
 
 ```json
 {
- "wp": {
-    "version": ["5.5"],
-    "plugins": ["./path/to/plugin", "./another/path/to/plugin"],
-    "themes": ["./path/to/theme"]
-  }
+    "wp": {
+        "version": ["5.5"],
+        "plugins": ["./path/to/plugin", "./another/path/to/plugin"],
+        "themes": ["./path/to/theme"]
+    }
 }
 ```
 
@@ -66,45 +66,45 @@ Configuration options are added to the [cypress configuration](https://docs.cypr
 
 ```json
 {
- "wp": {
-    "version": ["5.5"],
-    "plugins": ["./path/to/plugin", "./another/path/to/plugin"],
-    "themes": ["./path/to/theme"],
-    "muPlugins": {
-       "vip": true
-     }
-  }
+    "wp": {
+        "version": ["5.5"],
+        "plugins": ["./path/to/plugin", "./another/path/to/plugin"],
+        "themes": ["./path/to/theme"],
+        "muPlugins": {
+            "vip": true
+        }
+    }
 }
 ```
 
-#####  Plugins/Theme/Mu-plugins
+##### Plugins/Theme/Mu-plugins
 
 ```json
 {
- "wp": {
-    "version": ["5.5"],
-    "plugins": ["./path/to/plugin", "./another/path/to/plugin"],
-    "themes": ["./path/to/theme"],
-    "muPlugins": {
-       "path": "./path/to/mu-plugins "
-     }
-  }
+    "wp": {
+        "version": ["5.5"],
+        "plugins": ["./path/to/plugin", "./another/path/to/plugin"],
+        "themes": ["./path/to/theme"],
+        "muPlugins": {
+            "path": "./path/to/mu-plugins"
+        }
+    }
 }
 ```
 
-#####  Plugins/Theme/Mu-plugins with VIP
+##### Plugins/Theme/Mu-plugins with VIP
 
 ```json
 {
- "wp": {
-    "version": ["5.5"],
-    "plugins": ["./path/to/plugin", "./another/path/to/plugin"],
-    "themes": ["./path/to/theme"],
-    "muPlugins": {
-       "path": "./path/to/client-mu-plugins",
-       "vip": true
-     }
-  }
+    "wp": {
+        "version": ["5.5"],
+        "plugins": ["./path/to/plugin", "./another/path/to/plugin"],
+        "themes": ["./path/to/theme"],
+        "muPlugins": {
+            "path": "./path/to/client-mu-plugins",
+            "vip": true
+        }
+    }
 }
 ```
 
@@ -112,14 +112,14 @@ Configuration options are added to the [cypress configuration](https://docs.cypr
 
 ```json
 {
- "wp": {
-      "version": ["5.5"],
-      "wpContent": {
-        "path": "./wp-content",
-        "activeTheme": "twentytwentythree",
-        "activePlugins": ["my-plugin", "akismet"]
-      },
-  }
+    "wp": {
+        "version": ["5.5"],
+        "wpContent": {
+            "path": "./wp-content",
+            "activeTheme": "twentytwentythree",
+            "activePlugins": ["my-plugin", "akismet"]
+        }
+    }
 }
 ```
 
@@ -127,17 +127,17 @@ Configuration options are added to the [cypress configuration](https://docs.cypr
 
 ```json
 {
-  "wp": {
-    "version": ["5.5"],
-    "wpContent": {
-      "path": "./wp-content",
-      "activeTheme": "twentytwentythree",
-      "activePlugins": ["my-plugin", "akismet"]
-    },
-    "muPlugins": {
-      "vip": true
-    },
-    "configFile": "./wp-content/vip-config/vip-config.php",
-  }
+    "wp": {
+        "version": ["5.5"],
+        "wpContent": {
+            "path": "./wp-content",
+            "activeTheme": "twentytwentythree",
+            "activePlugins": ["my-plugin", "akismet"]
+        },
+        "muPlugins": {
+            "vip": true
+        },
+        "configFile": "./wp-content/vip-config/vip-config.php"
+    }
 }
 ```

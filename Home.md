@@ -51,7 +51,7 @@ WP Cypress is an NPM package that is designed to be installed on a per-project b
     });
     ```
 
-6. Update `/cypress.config.js` with [your configuration](#configuration).
+6. Update `/cypress.config.js` with [your configuration](#configuration)
 
 7. Start WP Cypress
 
@@ -173,8 +173,8 @@ module.exports = defineConfig({
     version: ['5.5'],
     wpContent: {
       path: './wp-content',
-      activeTheme: 'twentynineteen',
-      activePlugins: ['my-plugin', 'askimet'],
+      activeTheme: 'twentytwentythree',
+      activePlugins: ['my-plugin', 'akismet'],
     },
   },
 });
@@ -196,8 +196,8 @@ module.exports = defineConfig({
     version: ['5.5'],
     wpContent: {
       path: './wp-content',
-      activeTheme: 'twentynineteen',
-      activePlugins: ['my-plugin', 'askimet'],
+      activeTheme: 'twentytwentythree',
+      activePlugins: ['my-plugin', 'akismet'],
     },
     muPlugins: {
       vip: true,
