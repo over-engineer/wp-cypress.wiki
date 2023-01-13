@@ -8,4 +8,5 @@
 - [Auth and Users](https://github.com/bigbite/wp-cypress/wiki/Auth-and-Users)
 - [Cypress Commands](https://github.com/bigbite/wp-cypress/wiki/Cypress-Commands)
 - [Examples](https://github.com/bigbite/wp-cypress/wiki/Examples)
+- [Legacy Cypress](https://github.com/bigbite/wp-cypress/wiki/Legacy-Cypress)
 - [Troubleshooting](https://github.com/bigbite/wp-cypress/wiki/Troubleshooting)

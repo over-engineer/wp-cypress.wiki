@@ -10,143 +10,201 @@ WP Cypress is an NPM package that is designed to be installed on a per-project b
 
 ## Installation
 
+> **This guide is for Cypress 10 or later. If you are on an older version of Cypress, please see the [legacy cypress](https://github.com/bigbite/wp-cypress/wiki/Legacy-Cypress#installation) guide.**
+
 1. Install cypress
 
-```sh
-npm i cypress --save-dev
-```
+    ```sh
+    npm i --save-dev cypress
+    ```
+
 2. Initialize cypress
 
-```sh
-cypress open
-```
+    ```sh
+    cypress open
+    ```
 
 3. Install WP Cypress
 
-```sh
-npm i @bigbite/wp-cypress --save-dev
+      ```sh
+      npm i --save-dev @bigbite/wp-cypress
+      ```
 
-```
-4. Add the support file to `/cypress/support/index.js` 
+4. Add the support file to `/cypress/support/e2e.js` 
 
-```javascript
-import '@bigbite/wp-cypress/lib/cypress-support';
-```
+    ```javascript
+    import '@bigbite/wp-cypress/lib/cypress-support';
+    ```
 
-5. Add the plugin to `/cypress/plugins/index.js`.
+5. Add the plugin to `/cypress.config.js`, under the `e2e` key
 
-```javascript
-const wpCypressPlugin = require('@bigbite/wp-cypress/lib/cypress-plugin');
+    ```javascript
+    const { defineConfig } = require('cypress');
+    const wpCypressPlugin = require('@bigbite/wp-cypress/lib/cypress-plugin');
+    
+    module.exports = defineConfig({
+      e2e: {
+        setupNodeEvents(on, config) {
+          return wpCypressPlugin(on, config);
+        },
+      },
+    });
+    ```
 
-module.exports = async (on, config) => {
-  return wpCypressPlugin(on, config);
-}
-```
-
-6. Update `/cypress.json` with [your configuration](#configuration).
+6. Update `/cypress.config.js` with [your configuration](#configuration).
 
 7. Start WP Cypress
 
-```sh
-wp-cypress start
-```
+    ```sh
+    wp-cypress start
+    ```
 
 ## Configuration
 
-Configuration options are added to the [cypress configuration](https://docs.cypress.io/guides/references/configuration.html#Options) in `cypress.json` under the `wp` key. See the [configuration schema](https://github.com/bigbite/wp-cypress/wiki/Configuration-Options) for a full reference of available configuration.
+> **This guide is for Cypress 10 or later. If you are on an older version of Cypress, please see the [legacy cypress](https://github.com/bigbite/wp-cypress/wiki/Legacy-Cypress#configuration) guide.**
+
+Configuration options are added to the [cypress configuration](https://docs.cypress.io/guides/references/configuration.html#Options) in `cypress.config.js` under the `wp` key. See the [configuration schema](https://github.com/bigbite/wp-cypress/wiki/Configuration-Options) for a full reference of available configuration.
 
 ### Example Configurations
 
 ##### Plugins/Themes
 
-```json
-{
- "wp": {
-    "version": ["5.5"],
-    "plugins": ["./path/to/plugin", "./another/path/to/plugin"],
-    "themes": ["./path/to/theme"]
-  }
-}
+```javascript
+const { defineConfig } = require('cypress');
+const wpCypressPlugin = require('@bigbite/wp-cypress/lib/cypress-plugin');
+
+module.exports = defineConfig({
+  e2e: {
+    setupNodeEvents(on, config) {
+      return wpCypressPlugin(on, config);
+    },
+  },
+  wp: {
+    version: ['5.5'],
+    plugins: ['./path/to/plugin', './another/path/to/plugin'],
+    themes: ['./path/to/theme'],
+  },
+});
 ```
 
 ##### Plugins/Theme with VIP
 
-```json
-{
- "wp": {
-    "version": ["5.5"],
-    "plugins": ["./path/to/plugin", "./another/path/to/plugin"],
-    "themes": ["./path/to/theme"],
-    "muPlugins": {
-       "vip": true
-     }
-  }
-}
+```javascript
+const { defineConfig } = require('cypress');
+const wpCypressPlugin = require('@bigbite/wp-cypress/lib/cypress-plugin');
+
+module.exports = defineConfig({
+  e2e: {
+    setupNodeEvents(on, config) {
+      return wpCypressPlugin(on, config);
+    },
+  },
+  wp: {
+    version: ['5.5'],
+    plugins: ['./path/to/plugin', './another/path/to/plugin'],
+    themes: ['./path/to/theme'],
+    muPlugins: {
+      vip: true,
+    },
+  },
+});
 ```
 
 #####  Plugins/Theme/Mu-plugins
 
-```json
-{
- "wp": {
-    "version": ["5.5"],
-    "plugins": ["./path/to/plugin", "./another/path/to/plugin"],
-    "themes": ["./path/to/theme"],
-    "muPlugins": {
-       "path": "./path/to/mu-plugins "
-     }
-  }
-}
+```javascript
+const { defineConfig } = require('cypress');
+const wpCypressPlugin = require('@bigbite/wp-cypress/lib/cypress-plugin');
+
+module.exports = defineConfig({
+  e2e: {
+    setupNodeEvents(on, config) {
+      return wpCypressPlugin(on, config);
+    },
+  },
+  wp: {
+    version: ['5.5'],
+    plugins: ['./path/to/plugin', './another/path/to/plugin'],
+    themes: ['./path/to/theme'],
+    muPlugins: {
+      path: './path/to/mu-plugins',
+    },
+  },
+});
 ```
 
 #####  Plugins/Theme/Mu-plugins with VIP
 
-```json
-{
- "wp": {
-    "version": ["5.5"],
-    "plugins": ["./path/to/plugin", "./another/path/to/plugin"],
-    "themes": ["./path/to/theme"],
-    "muPlugins": {
-       "path": "./path/to/client-mu-plugins",
-       "vip": true
-     }
-  }
-}
+```javascript
+const { defineConfig } = require('cypress');
+const wpCypressPlugin = require('@bigbite/wp-cypress/lib/cypress-plugin');
+
+module.exports = defineConfig({
+  e2e: {
+    setupNodeEvents(on, config) {
+      return wpCypressPlugin(on, config);
+    },
+  },
+  wp: {
+    version: ['5.5'],
+    plugins: ['./path/to/plugin', './another/path/to/plugin'],
+    themes: ['./path/to/theme'],
+    muPlugins: {
+      path: './path/to/client-mu-plugins',
+      vip: true,
+    },
+  },
+});
 ```
 
 ##### WP Content
 
-```json
-{
- "wp": {
-      "version": ["5.5"],
-      "wpContent": {
-        "path": "./wp-content",
-        "activeTheme": "twentynineteen",
-        "activePlugins": ["my-plugin", "askimet"]
-      },
-  }
-}
+```javascript
+const { defineConfig } = require('cypress');
+const wpCypressPlugin = require('@bigbite/wp-cypress/lib/cypress-plugin');
+
+module.exports = defineConfig({
+  e2e: {
+    setupNodeEvents(on, config) {
+      return wpCypressPlugin(on, config);
+    },
+  },
+  wp: {
+    version: ['5.5'],
+    wpContent: {
+      path: './wp-content',
+      activeTheme: 'twentynineteen',
+      activePlugins: ['my-plugin', 'askimet'],
+    },
+  },
+});
 ```
 
 ##### WP Content with VIP
 
-```json
-{
-  "wp": {
-    "version": ["5.5"],
-    "wpContent": {
-      "path": "./wp-content",
-      "activeTheme": "twentynineteen",
-      "activePlugins": ["my-plugin", "askimet"]
+```javascript
+const { defineConfig } = require('cypress');
+const wpCypressPlugin = require('@bigbite/wp-cypress/lib/cypress-plugin');
+
+module.exports = defineConfig({
+  e2e: {
+    setupNodeEvents(on, config) {
+      return wpCypressPlugin(on, config);
     },
-    "muPlugins": {
-      "vip": true
+  },
+  wp: {
+    version: ['5.5'],
+    wpContent: {
+      path: './wp-content',
+      activeTheme: 'twentynineteen',
+      activePlugins: ['my-plugin', 'askimet'],
     },
-    "configFile": "./wp-content/vip-config/vip-config.php",
-  }
-}
+    muPlugins: {
+      vip: true,
+    },
+    configFile: './wp-content/vip-config/vip-config.php',
+  },
+});
 ```
 
 ## Getting Started
@@ -159,7 +217,7 @@ start | Start a test environment | `wp-cypress start` | `--no-volumes`
 stop | Stop the current test environment | `wp-cypress stop` | 
 wp | Execute the WordPress CLI in the running container | `wp-cypress wp "cli version"` | 
 
-By default, WP Cypress will run on port 80 and be available to access at `http://localhost` unless a custom port number is specified in the configuration options or you are using a multisite with custom domains and subdomains. In this case you should specify the `baseUrl` for cypress.
+By default, WP Cypress will run on port `80` and be available to access at `http://localhost` unless a custom port number is specified in the configuration options, or you are using a multisite with custom domains and subdomains. In this case you should specify the `baseUrl` for cypress.
 
 Start a test environment by running `wp-cypress start` in your project root directory. This may take a while as it builds and starts a new docker container — however, subsequent builds will be quicker. 
 
